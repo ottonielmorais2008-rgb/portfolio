@@ -20,6 +20,20 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'extension-risk-scorer',
+    title: 'Extension Risk Scorer',
+    categories: ['AI', 'Security'],
+    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
+    summary: 'Paste a browser extension manifest.json and get a 0-100 risk score, with each finding tied to the exact field.',
+    description:
+      'The page opens on an intentionally over-privileged example manifest, clearly labelled as an example, with a low-risk theme toggle and a medium-risk mail helper available as well. Paste a Manifest V2 or V3 document and a deterministic rules engine flags patterns such as broad host access, cookies, webRequest, scripting, debugger access and unsafe CSP, each with a severity and the exact field as evidence. The output is a 0-100 score. Manifests are validated with Zod in a tolerant way, so extra fields are kept and parse issues are reported instead of failing the whole document. An optional button asks Gemini to explain the score already on screen; if the key is missing or the model fails, a local summary is used instead. This reviews the manifest only, not the extension\'s code.',
+    liveUrl: 'https://extension-risk-scorer.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/extension-risk-scorer',
+    thumbnail: 'extension-risk-scorer.webp',
+    created: '2026-11',
+  },
+
+  {
     slug: 'erc8004-agent-explorer',
     title: 'ERC-8004 Agent Explorer',
     categories: ['Crypto', 'AI'],
@@ -108,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://crypto-flow-graph.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-flow-graph',
     thumbnail: 'crypto-flow-graph.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'browser-voice-assistant',
-    title: 'Browser Voice Assistant',
-    categories: ['AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Gemini', 'Web Speech API'],
-    summary: 'Speak or type a question in the browser. Gemini answers, and the reply is read aloud.',
-    description:
-      'Click or hold the microphone to dictate a question, or type instead. A short history is sent to a serverless function that calls Gemini, and the reply is spoken with the Web Speech API. The interface includes a voice picker, a speaking rate, a stop button, and clear errors for a denied microphone, an unsupported browser, or an API limit. Speech recognition works best in Chrome; other browsers can use the text box.',
-    liveUrl: 'https://browser-voice-assistant.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/browser-voice-assistant',
-    thumbnail: 'browser-voice-assistant.webp',
     created: '2026-11',
   },
 ];

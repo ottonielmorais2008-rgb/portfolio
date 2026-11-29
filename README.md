@@ -12,14 +12,14 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
-| Browser Voice Assistant | [Demo](https://browser-voice-assistant.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/browser-voice-assistant) |
-| Solana Token Risk Checker | [Demo](https://solana-token-risk-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-token-risk-checker) |
-| AI Threat Modeler | [Demo](https://ai-threat-modeler.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-threat-modeler) |
-| Hallucination Detector | [Demo](https://hallucination-detector-five.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/hallucination-detector) |
-| Vulnerability Tracker | [Demo](https://vuln-tracker-seven.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/vuln-tracker) |
-| Text-to-SQL Assistant | [Demo](https://text-to-sql-assistant-tau.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/text-to-sql-assistant) |
-| Wallet Explorer | [Demo](https://wallet-explorer-ten.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/wallet-explorer) |
-| AI CV Analyzer | [Demo](https://ai-cv-analyzer-pink.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-cv-analyzer) |
+| Extension Risk Scorer | [Demo](https://extension-risk-scorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/extension-risk-scorer) |
+| ERC-8004 Agent Explorer | [Demo](https://erc8004-agent-explorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/erc8004-agent-explorer) |
+| Calibrated LLM Judge | [Demo](https://calibrated-llm-judge.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge) |
+| AI Code Auditor | [Demo](https://ai-code-auditor-two.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-code-auditor) |
+| Typed Multi-Agent Team | [Demo](https://typed-agent-team.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/typed-agent-team) |
+| Solana AML Risk Flagger | [Demo](https://solana-aml-risk-flagger.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-aml-risk-flagger) |
+| Address Poisoning Detector | [Demo](https://address-poisoning-detector.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/address-poisoning-detector) |
+| Crypto Flow Graph | [Demo](https://crypto-flow-graph.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/crypto-flow-graph) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 
