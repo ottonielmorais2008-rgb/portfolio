@@ -34,9 +34,9 @@ export const skills: SkillGroup[] = [
     summary:
       'Threat modeling, OWASP-minded reviews, and practical Linux auditing. I treat security as part of the build, not a later pass.',
     thumbnails: [
+      'extension-risk-scorer.webp',
       'ai-threat-modeler.webp',
       'vuln-tracker.webp',
-      'linux-security-audit.webp',
     ],
   },
   {

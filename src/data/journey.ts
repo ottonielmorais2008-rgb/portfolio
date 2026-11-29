@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Extension Risk Scorer',
+    type: 'AI / Security',
+    month: 'Nov 2026',
+    isoMonth: '2026-11',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/extension-risk-scorer',
+    liveUrl: 'https://extension-risk-scorer.vercel.app',
+    thumbnails: ['extension-risk-scorer.webp'],
+  },
+  {
     name: 'ERC-8004 Agent Explorer',
     type: 'Crypto / AI',
     month: 'Nov 2026',
