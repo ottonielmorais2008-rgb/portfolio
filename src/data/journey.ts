@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'AI Contract Reviewer',
+    type: 'AI',
+    month: 'Nov 2026',
+    isoMonth: '2026-11',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer',
+    liveUrl: 'https://ai-contract-reviewer-ruby.vercel.app',
+    thumbnails: ['ai-contract-reviewer.webp'],
+  },
+  {
     name: 'Extension Risk Scorer',
     type: 'AI / Security',
     month: 'Nov 2026',

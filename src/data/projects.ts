@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'ai-contract-reviewer',
+    title: 'AI Contract Reviewer',
+    categories: ['AI'],
+    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
+    summary: 'Paste a contract and get structured findings: the quoted clause, a risk level, a plain-language explanation and a suggested edit.',
+    description:
+      'The page opens on a clearly labelled sample freelance agreement with deliberately risky clauses, and also includes sample SaaS terms and an NDA. Paste a contract and the review returns JSON validated with Zod: each finding has a quoted span, a category, a risk level, an explanation and a suggested edit, shown as a diff. Matching clauses are highlighted in the text. Quotes are located with whitespace normalization; findings that cannot be located are marked as such. The live path calls Gemini from a serverless function; if the key is missing or the model fails, deterministic demo findings still run. This is an educational demo, not legal advice.',
+    liveUrl: 'https://ai-contract-reviewer-ruby.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer',
+    thumbnail: 'ai-contract-reviewer.webp',
+    created: '2026-11',
+  },
+  {
     slug: 'extension-risk-scorer',
     title: 'Extension Risk Scorer',
     categories: ['AI', 'Security'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://address-poisoning-detector.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/address-poisoning-detector',
     thumbnail: 'address-poisoning-detector.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'crypto-flow-graph',
-    title: 'Crypto Flow Graph',
-    categories: ['Crypto', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Bitcoin', 'Ethereum', 'Gemini'],
-    summary: 'Paste a Bitcoin or Ethereum address or transaction hash to see how funds move between addresses.',
-    description:
-      'The demo opens with a real Bitcoin payout already drawn as an interactive graph. Paste an address or transaction hash and the chain is detected automatically. Nodes are addresses, edges are transfers with amounts, and a click expands an address or opens the explorer. An optional button sends a compact summary of the visible graph to Gemini, which is told not to invent entity names. The app is read-only: there is no wallet connection and no signing. Bitcoin data comes from mempool.space; Ethereum address history comes from Blockscout, because a plain Ethereum RPC cannot list an address\'s transactions.',
-    liveUrl: 'https://crypto-flow-graph.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-flow-graph',
-    thumbnail: 'crypto-flow-graph.webp',
     created: '2026-11',
   },
 ];

@@ -37,6 +37,7 @@ describe('filterProjects', () => {
   it('returns AI projects including the dual-tagged code auditor', () => {
     const result = filterProjects(projects, 'AI').map((p) => p.slug);
     expect(result).toEqual([
+      'ai-contract-reviewer',
       'extension-risk-scorer',
       'erc8004-agent-explorer',
       'calibrated-llm-judge',
@@ -44,7 +45,6 @@ describe('filterProjects', () => {
       'typed-agent-team',
       'solana-aml-risk-flagger',
       'address-poisoning-detector',
-      'crypto-flow-graph',
     ]);
   });
 
@@ -53,9 +53,9 @@ describe('filterProjects', () => {
     expect(result).toEqual(['extension-risk-scorer', 'ai-code-auditor', 'solana-aml-risk-flagger', 'address-poisoning-detector']);
   });
 
-  it('returns the explorer, the AML flagger, the poisoning detector and the flow graph for Crypto', () => {
+  it('returns the explorer, the AML flagger and the poisoning detector for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
-    expect(result).toEqual(['erc8004-agent-explorer', 'solana-aml-risk-flagger', 'address-poisoning-detector', 'crypto-flow-graph']);
+    expect(result).toEqual(['erc8004-agent-explorer', 'solana-aml-risk-flagger', 'address-poisoning-detector']);
   });
 
   it('does not mutate the original list', () => {
@@ -70,7 +70,7 @@ describe('countByFilter and isFilterId', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
     expect(countByFilter(projects, 'AI')).toBe(8);
     expect(countByFilter(projects, 'Security')).toBe(4);
-    expect(countByFilter(projects, 'Crypto')).toBe(4);
+    expect(countByFilter(projects, 'Crypto')).toBe(3);
   });
 
   it('accepts only known filter ids', () => {
