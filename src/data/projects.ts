@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'crypto-price-crosscheck',
+    title: 'Crypto Price Cross-Checker',
+    categories: ['Crypto', 'AI'],
+    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
+    summary: 'Compare a token\'s USD price across CoinGecko, Pyth Hermes and Coinbase, and flag a spread, a stale quote or a source that failed.',
+    description:
+      'The app fetches a token\'s USD price from three public sources and shows an evidence table with each price, timestamp and deviation from the median. You can change the spread threshold (default 0.5%) and how old a quote may be before it is marked stale. Gemini is asked for a short consistency comment only when every source is fresh and the spread is inside the threshold; otherwise the comment is refused and the reasons stay on screen. If the key is missing or the model fails, a local comment is used instead, still only when the sources agree. The app is read-only: no wallet, no signing, no keys in the browser. This is a consistency check, not trading advice.',
+    liveUrl: 'https://crypto-price-crosscheck.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck',
+    thumbnail: 'crypto-price-crosscheck.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'ai-contract-reviewer',
     title: 'AI Contract Reviewer',
     categories: ['AI'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://solana-aml-risk-flagger.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-aml-risk-flagger',
     thumbnail: 'solana-aml-risk-flagger.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'address-poisoning-detector',
-    title: 'Address Poisoning Detector',
-    categories: ['Crypto', 'Security', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Ethereum', 'Blockscout', 'Gemini'],
-    summary: 'Paste an Ethereum address to find lookalike addresses, fake USDT/USDC tokens, zero-value and dust transfers planted in its history.',
-    description:
-      'Address poisoning tricks people into copying an attacker\'s address from their own history. The demo opens on a real address under an active campaign. The app reads recent ERC-20 transfers from the public Blockscout API and flags lookalike addresses (same first and last characters as a real counterparty), fake USDT/USDC tokens that use homoglyphs or invisible characters, zero-value and dust transfers, and the critical case where real funds went to a lookalike. Each warning shows the two addresses side by side with the copied characters highlighted and explains the risk in plain English. An optional button asks Gemini to explain a validated summary. It is read-only: no wallet, no signing, no keys.',
-    liveUrl: 'https://address-poisoning-detector.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/address-poisoning-detector',
-    thumbnail: 'address-poisoning-detector.webp',
     created: '2026-11',
   },
 ];

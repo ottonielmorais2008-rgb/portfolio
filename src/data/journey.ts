@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Crypto Price Cross-Checker',
+    type: 'Crypto / AI',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck',
+    liveUrl: 'https://crypto-price-crosscheck.vercel.app',
+    thumbnails: ['crypto-price-crosscheck.webp'],
+  },
+  {
     name: 'AI Contract Reviewer',
     type: 'AI',
     month: 'Nov 2026',

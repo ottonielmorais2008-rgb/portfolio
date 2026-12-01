@@ -18,8 +18,8 @@ const monthName: Record<string, string> = {
 };
 
 describe('journey data', () => {
-  it('lists thirty-one real repositories', () => {
-    expect(journey).toHaveLength(31);
+  it('lists thirty-two real repositories', () => {
+    expect(journey).toHaveLength(32);
     expect(journeyHeading).toBe('20+ projects shipped');
   });
 
@@ -30,7 +30,7 @@ describe('journey data', () => {
     for (const item of journey) {
       expect(item.name.length).toBeGreaterThan(3);
       expect(item.type.length).toBeGreaterThan(1);
-      expect(item.isoMonth).toMatch(/^\d{4}-(10|11)$/);
+      expect(item.isoMonth).toMatch(/^\d{4}-(10|11|12)$/);
       const [, mm] = item.isoMonth.split('-');
       expect(item.month).toBe(`${monthName[mm]} ${item.isoMonth.slice(0, 4)}`);
       expect(item.repoUrl).toMatch(
