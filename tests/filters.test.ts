@@ -44,18 +44,17 @@ describe('filterProjects', () => {
       'calibrated-llm-judge',
       'ai-code-auditor',
       'typed-agent-team',
-      'solana-aml-risk-flagger',
     ]);
   });
 
   it('returns Security projects including the dual-tagged code auditor', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['extension-risk-scorer', 'ai-code-auditor', 'solana-aml-risk-flagger']);
+    expect(result).toEqual(['extension-risk-scorer', 'ai-code-auditor']);
   });
 
-  it('returns the cross-checker, the explorer and the AML flagger for Crypto', () => {
+  it('returns the mining monitor, the cross-checker and the explorer for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
-    expect(result).toEqual(['crypto-price-crosscheck', 'erc8004-agent-explorer', 'solana-aml-risk-flagger']);
+    expect(result).toEqual(['btc-mining-concentration', 'crypto-price-crosscheck', 'erc8004-agent-explorer']);
   });
 
   it('does not mutate the original list', () => {
@@ -68,8 +67,8 @@ describe('filterProjects', () => {
 describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
-    expect(countByFilter(projects, 'AI')).toBe(8);
-    expect(countByFilter(projects, 'Security')).toBe(3);
+    expect(countByFilter(projects, 'AI')).toBe(7);
+    expect(countByFilter(projects, 'Security')).toBe(2);
     expect(countByFilter(projects, 'Crypto')).toBe(3);
   });
 

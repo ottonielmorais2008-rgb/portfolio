@@ -54,7 +54,7 @@ describe('featured project data', () => {
   });
 
   it('looks up projects by slug and ignores unknown slugs', () => {
-    expect(getProject('solana-aml-risk-flagger')?.title).toBe('Solana AML Risk Flagger');
+    expect(getProject('btc-mining-concentration')?.title).toBe('Bitcoin Mining Concentration Monitor');
     expect(getProject('missing')).toBeUndefined();
   });
 

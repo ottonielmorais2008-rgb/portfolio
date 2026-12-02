@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Bitcoin Mining Concentration Monitor',
+    type: 'Crypto',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/btc-mining-concentration',
+    liveUrl: 'https://btc-mining-concentration.vercel.app',
+    thumbnails: ['btc-mining-concentration.webp'],
+  },
+  {
     name: 'Crypto Price Cross-Checker',
     type: 'Crypto / AI',
     month: 'Dec 2026',

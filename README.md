@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| Bitcoin Mining Concentration Monitor | [Demo](https://btc-mining-concentration.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration) |
 | Crypto Price Cross-Checker | [Demo](https://crypto-price-crosscheck.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck) |
 | AI Contract Reviewer | [Demo](https://ai-contract-reviewer-ruby.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer) |
 | Extension Risk Scorer | [Demo](https://extension-risk-scorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/extension-risk-scorer) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | Calibrated LLM Judge | [Demo](https://calibrated-llm-judge.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge) |
 | AI Code Auditor | [Demo](https://ai-code-auditor-two.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-code-auditor) |
 | Typed Multi-Agent Team | [Demo](https://typed-agent-team.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/typed-agent-team) |
-| Solana AML Risk Flagger | [Demo](https://solana-aml-risk-flagger.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-aml-risk-flagger) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 
