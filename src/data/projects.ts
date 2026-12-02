@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'btc-mining-concentration',
+    title: 'Bitcoin Mining Concentration Monitor',
+    categories: ['Crypto'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'mempool.space'],
+    summary: 'See which mining pools found the latest Bitcoin blocks over 24 hours and one week, get an alert when one pool passes 50%, and see how few pools hold a majority.',
+    description:
+      'The app reads public mining statistics from the keyless mempool.space API and charts each pool\'s share of blocks for the last 24 hours and the last week on a fixed 0 to 100% scale with a marked 50% line. A banner raises an alert when any single pool is strictly above 50% in either window, and the app counts the fewest pools whose shares add up to a majority. The share, majority and threshold logic is a separate pure module with unit tests, including the exact 50% boundary. Loading, network errors, malformed responses and empty data each have their own honest state. It is read-only: no wallet, no signing, no keys. Pool shares are a noisy proxy for hashrate, so this is an educational view, not a security rating.',
+    liveUrl: 'https://btc-mining-concentration.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/btc-mining-concentration',
+    thumbnail: 'btc-mining-concentration.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'crypto-price-crosscheck',
     title: 'Crypto Price Cross-Checker',
     categories: ['Crypto', 'AI'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://typed-agent-team.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/typed-agent-team',
     thumbnail: 'typed-agent-team.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'solana-aml-risk-flagger',
-    title: 'Solana AML Risk Flagger',
-    categories: ['Crypto', 'Security', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Solana RPC', 'Gemini'],
-    summary: 'Paste a Solana address to flag fast in/out transfers, many small inbound payments, repeated counterparties and bursts of activity. Every flag is backed by a transaction signature.',
-    description:
-      'The demo opens on a real mainnet address whose recent public SOL transfers trigger the built-in heuristics. The app reads recent transactions from a free public RPC, with a fallback and retries, and flags funds that arrive and leave again quickly, many small inbound transfers from several counterparties, the same counterparty used over and over, and a sudden burst of activity. Every flag links to its evidence on Solana Explorer. An optional button asks Gemini to explain a validated summary of the alerts; the flags stand on their own without it. The app is read-only: no wallet, no signing, no keys. These are transparent patterns, not a finding of money laundering.',
-    liveUrl: 'https://solana-aml-risk-flagger.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-aml-risk-flagger',
-    thumbnail: 'solana-aml-risk-flagger.webp',
     created: '2026-11',
   },
 ];
