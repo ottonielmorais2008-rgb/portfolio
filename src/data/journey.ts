@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Supabase RLS Tester',
+    type: 'Security / AI',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/supabase-rls-tester',
+    liveUrl: 'https://supabase-rls-tester.vercel.app',
+    thumbnails: ['supabase-rls-tester.webp'],
+  },
+  {
     name: 'EIP-7702 Delegation Checker',
     type: 'Crypto / Security',
     month: 'Dec 2026',

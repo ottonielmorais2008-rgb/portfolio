@@ -54,7 +54,7 @@ describe('featured project data', () => {
   });
 
   it('looks up projects by slug and ignores unknown slugs', () => {
-    expect(getProject('eip7702-delegation-checker')?.title).toBe('EIP-7702 Delegation Checker');
+    expect(getProject('supabase-rls-tester')?.title).toBe('Supabase RLS Tester');
     expect(getProject('missing')).toBeUndefined();
   });
 

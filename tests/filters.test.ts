@@ -8,7 +8,7 @@ import {
 } from '../src/lib/filters';
 
 describe('matchesFilter', () => {
-  const auditor = projects.find((p) => p.slug === 'ai-code-auditor')!;
+  const auditor = projects.find((p) => p.slug === 'supabase-rls-tester')!;
   const explorer = projects.find((p) => p.slug === 'erc8004-agent-explorer')!;
   it('returns every project for All', () => {
     expect(matchesFilter(auditor, 'All')).toBe(true);
@@ -34,21 +34,21 @@ describe('filterProjects', () => {
     expect(filterProjects(projects, 'All')).toHaveLength(8);
   });
 
-  it('returns AI projects including the dual-tagged code auditor', () => {
+  it('returns AI projects including the dual-tagged RLS tester', () => {
     const result = filterProjects(projects, 'AI').map((p) => p.slug);
     expect(result).toEqual([
+      'supabase-rls-tester',
       'crypto-price-crosscheck',
       'ai-contract-reviewer',
       'extension-risk-scorer',
       'erc8004-agent-explorer',
       'calibrated-llm-judge',
-      'ai-code-auditor',
     ]);
   });
 
-  it('returns Security projects including the dual-tagged code auditor', () => {
+  it('returns Security projects including the dual-tagged RLS tester', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['eip7702-delegation-checker', 'extension-risk-scorer', 'ai-code-auditor']);
+    expect(result).toEqual(['supabase-rls-tester', 'eip7702-delegation-checker', 'extension-risk-scorer']);
   });
 
   it('returns the delegation checker, the mining monitor, the cross-checker and the explorer for Crypto', () => {
