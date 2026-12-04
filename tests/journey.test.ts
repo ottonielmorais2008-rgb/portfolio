@@ -18,8 +18,8 @@ const monthName: Record<string, string> = {
 };
 
 describe('journey data', () => {
-  it('lists thirty-four real repositories', () => {
-    expect(journey).toHaveLength(34);
+  it('lists thirty-five real repositories', () => {
+    expect(journey).toHaveLength(35);
     expect(journeyHeading).toBe('20+ projects shipped');
   });
 

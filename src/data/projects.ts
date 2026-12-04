@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'supabase-rls-tester',
+    title: 'Supabase RLS Tester',
+    categories: ['Security', 'AI'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Supabase', 'Gemini'],
+    summary: 'Signs in as an anonymous visitor, the owner of a note and another user, tries to read, insert, update and delete the note on two demo Supabase tables, and shows a pass/fail matrix of expected versus actual access.',
+    description:
+      'Row Level Security that is switched on is not always protecting anything. A Vercel serverless function signs in two throwaway demo accounts and the anon role, then probes a deliberately broken table (RLS on, but a policy that allows everything) and an owner-only table whose policies compare owner_id with auth.uid(). Each write is verified by reading the row back as the owner, because PostgREST answers a blocked update or delete with a normal success and zero rows, and every test row is removed after the run. The broken table shows 8 data leaks out of 12 checks; the fixed one passes all 12. For each failure, Gemini (free tier) explains the problem in plain English and suggests the SQL policy fix; the reply is validated with Zod and replaced by a clearly labelled built-in explanation if it is unusable. Credentials stay in server-side environment variables, no service role key is used, and the schema and policies are versioned as SQL migrations.',
+    liveUrl: 'https://supabase-rls-tester.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/supabase-rls-tester',
+    thumbnail: 'supabase-rls-tester.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'eip7702-delegation-checker',
     title: 'EIP-7702 Delegation Checker',
     categories: ['Crypto', 'Security'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://calibrated-llm-judge.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge',
     thumbnail: 'calibrated-llm-judge.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'ai-code-auditor',
-    title: 'AI Code Auditor',
-    categories: ['AI', 'Security'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'Paste source or a public GitHub file URL and get structured findings: line, severity, CWE and a suggested fix.',
-    description:
-      'The page opens on an intentionally vulnerable SQL-injection sample, with XSS, a hardcoded secret placeholder and path traversal available as well. Paste a snippet or a public GitHub file URL and the audit returns JSON validated with Zod: each finding has a line, a severity, a CWE id, an explanation and a suggested fix. The matching lines are highlighted in the source. The live path calls Gemini from a serverless function; if the key is missing or the model fails, deterministic demo findings still run. Public files are fetched server-side only from raw.githubusercontent.com, with a size limit. This is an educational demo, not a complete security review.',
-    liveUrl: 'https://ai-code-auditor-two.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/ai-code-auditor',
-    thumbnail: 'ai-code-auditor.webp',
     created: '2026-11',
   },
 ];
