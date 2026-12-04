@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| EIP-7702 Delegation Checker | [Demo](https://eip7702-delegation-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker) |
 | Bitcoin Mining Concentration Monitor | [Demo](https://btc-mining-concentration.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration) |
 | Crypto Price Cross-Checker | [Demo](https://crypto-price-crosscheck.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck) |
 | AI Contract Reviewer | [Demo](https://ai-contract-reviewer-ruby.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | ERC-8004 Agent Explorer | [Demo](https://erc8004-agent-explorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/erc8004-agent-explorer) |
 | Calibrated LLM Judge | [Demo](https://calibrated-llm-judge.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge) |
 | AI Code Auditor | [Demo](https://ai-code-auditor-two.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-code-auditor) |
-| Typed Multi-Agent Team | [Demo](https://typed-agent-team.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/typed-agent-team) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 
