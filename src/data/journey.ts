@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'EIP-7702 Delegation Checker',
+    type: 'Crypto / Security',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker',
+    liveUrl: 'https://eip7702-delegation-checker.vercel.app',
+    thumbnails: ['eip7702-delegation-checker.webp'],
+  },
+  {
     name: 'Bitcoin Mining Concentration Monitor',
     type: 'Crypto',
     month: 'Dec 2026',

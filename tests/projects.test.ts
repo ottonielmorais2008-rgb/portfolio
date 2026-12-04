@@ -54,7 +54,7 @@ describe('featured project data', () => {
   });
 
   it('looks up projects by slug and ignores unknown slugs', () => {
-    expect(getProject('btc-mining-concentration')?.title).toBe('Bitcoin Mining Concentration Monitor');
+    expect(getProject('eip7702-delegation-checker')?.title).toBe('EIP-7702 Delegation Checker');
     expect(getProject('missing')).toBeUndefined();
   });
 

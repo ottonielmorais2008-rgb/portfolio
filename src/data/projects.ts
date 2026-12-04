@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'eip7702-delegation-checker',
+    title: 'EIP-7702 Delegation Checker',
+    categories: ['Crypto', 'Security'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'viem'],
+    summary: 'Paste an EVM address and see whether it is a plain account, a wallet that has delegated to a contract with EIP-7702, or a regular smart contract, on Ethereum, Base or BNB Chain.',
+    description:
+      'The app reads an account\'s code with eth_getCode through a keyless public RPC using viem. Empty code is an EOA, exactly 23 bytes starting 0xef0100 is a delegated EOA, and anything else is a contract, so delegated wallets are no longer mislabelled as contracts. For a delegated account it shows the 20-byte delegate with an explorer link, checks whether the delegate holds code, and warns when the delegate is on a public sweeper list (SweepCheck, CC BY 4.0). It also explains in plain English how to revoke a delegation by signing an authorization that points to the zero address. The classification logic is a pure module covered by unit tests with a mocked RPC. It is read-only: no wallet connection, no signing, no keys. A delegate missing from the list is not proof of safety, so this is an educational tool, not a security audit.',
+    liveUrl: 'https://eip7702-delegation-checker.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker',
+    thumbnail: 'eip7702-delegation-checker.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'btc-mining-concentration',
     title: 'Bitcoin Mining Concentration Monitor',
     categories: ['Crypto'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://ai-code-auditor-two.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/ai-code-auditor',
     thumbnail: 'ai-code-auditor.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'typed-agent-team',
-    title: 'Typed Multi-Agent Team',
-    categories: ['AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'A supervisor routes a coding task through a Researcher, a Coder and a Reviewer. Every hand-off is validated with Zod.',
-    description:
-      'Type a coding task and watch the team work through it on a live timeline. The Researcher writes notes and acceptance checks, the Coder implements a single file, and the Reviewer either approves the work or sends it back with must-fix issues. The supervisor validates every payload against a Zod schema, retries once if the shape is wrong, and stops after two revisions. The live path calls Gemini from a serverless function; if the key is missing or the model fails, a deterministic demo team and a canned sample run still show the full loop.',
-    liveUrl: 'https://typed-agent-team.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/typed-agent-team',
-    thumbnail: 'typed-agent-team.webp',
     created: '2026-11',
   },
 ];
