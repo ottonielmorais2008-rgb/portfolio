@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'solana-rwa-dashboard',
+    title: 'Solana RWA Dashboard',
+    categories: ['Crypto'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Solana RPC'],
+    summary: 'A read-only dashboard of 21 tokenized treasuries, stocks and ETFs on Solana, with every mint address linked to the issuer page it came from.',
+    description:
+      'Fake tokens can copy an official name and ticker, so each mint in the curated list was copied from an issuer page (Ondo, xStocks, BlackRock, Superstate and Franklin Templeton) and that source is stored per token and shown on its card. From a keyless public RPC the page reads each mint: exact supply, decimals, SPL Token or Token-2022, whether a mint or freeze authority is set, and the issuer controls built into the mint, such as a permanent delegate, a transfer hook, a pause switch or a scaled balance. The latest transactions load on demand with Solscan and Solana Explorer links. A category filter and search narrow the list, and a rate-limited RPC falls back to a second endpoint and then to a clear notice. There is no wallet connection, no key and no price. It is built for people who want to verify an official mint or compare issuers, not as financial advice.',
+    liveUrl: 'https://solana-rwa-dashboard.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard',
+    thumbnail: 'solana-rwa-dashboard.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'supabase-rls-tester',
     title: 'Supabase RLS Tester',
     categories: ['Security', 'AI'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     liveUrl: 'https://erc8004-agent-explorer.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/erc8004-agent-explorer',
     thumbnail: 'erc8004-agent-explorer.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'calibrated-llm-judge',
-    title: 'Calibrated LLM Judge',
-    categories: ['AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'Label sample model responses, run a Gemini judge against an editable rubric, and measure agreement with accuracy and Cohen\'s kappa.',
-    description:
-      'The page opens on a bundled sample of fifty labelled responses, clearly marked as example data. You can edit the human scores or add a new labelled pair; labels stay in the browser. An editable rubric, including the pass threshold, is sent to Gemini in batches from a serverless function. The output is validated with Zod and retried once if the shape is wrong. The page then shows percent agreement, Cohen\'s kappa, a confusion matrix and a disagreement list. After you tweak the rubric and run the judge again, you can compare v1 with v2. If the key is missing or the model fails, precomputed demo scores still run.',
-    liveUrl: 'https://calibrated-llm-judge.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge',
-    thumbnail: 'calibrated-llm-judge.webp',
     created: '2026-11',
   },
 ];
