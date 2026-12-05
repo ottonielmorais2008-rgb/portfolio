@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Solana RWA Dashboard',
+    type: 'Crypto',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard',
+    liveUrl: 'https://solana-rwa-dashboard.vercel.app',
+    thumbnails: ['solana-rwa-dashboard.webp'],
+  },
+  {
     name: 'Supabase RLS Tester',
     type: 'Security / AI',
     month: 'Dec 2026',

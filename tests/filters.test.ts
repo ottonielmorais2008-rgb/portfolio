@@ -42,7 +42,6 @@ describe('filterProjects', () => {
       'ai-contract-reviewer',
       'extension-risk-scorer',
       'erc8004-agent-explorer',
-      'calibrated-llm-judge',
     ]);
   });
 
@@ -51,9 +50,10 @@ describe('filterProjects', () => {
     expect(result).toEqual(['supabase-rls-tester', 'eip7702-delegation-checker', 'extension-risk-scorer']);
   });
 
-  it('returns the delegation checker, the mining monitor, the cross-checker and the explorer for Crypto', () => {
+  it('returns the RWA dashboard, the delegation checker, the mining monitor, the cross-checker and the explorer for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
     expect(result).toEqual([
+      'solana-rwa-dashboard',
       'eip7702-delegation-checker',
       'btc-mining-concentration',
       'crypto-price-crosscheck',
@@ -71,9 +71,9 @@ describe('filterProjects', () => {
 describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
-    expect(countByFilter(projects, 'AI')).toBe(6);
+    expect(countByFilter(projects, 'AI')).toBe(5);
     expect(countByFilter(projects, 'Security')).toBe(3);
-    expect(countByFilter(projects, 'Crypto')).toBe(4);
+    expect(countByFilter(projects, 'Crypto')).toBe(5);
   });
 
   it('accepts only known filter ids', () => {

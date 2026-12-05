@@ -54,7 +54,7 @@ describe('featured project data', () => {
   });
 
   it('looks up projects by slug and ignores unknown slugs', () => {
-    expect(getProject('supabase-rls-tester')?.title).toBe('Supabase RLS Tester');
+    expect(getProject('solana-rwa-dashboard')?.title).toBe('Solana RWA Dashboard');
     expect(getProject('missing')).toBeUndefined();
   });
 

@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| Solana RWA Dashboard | [Demo](https://solana-rwa-dashboard.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard) |
 | Supabase RLS Tester | [Demo](https://supabase-rls-tester.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/supabase-rls-tester) |
 | EIP-7702 Delegation Checker | [Demo](https://eip7702-delegation-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker) |
 | Bitcoin Mining Concentration Monitor | [Demo](https://btc-mining-concentration.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | AI Contract Reviewer | [Demo](https://ai-contract-reviewer-ruby.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer) |
 | Extension Risk Scorer | [Demo](https://extension-risk-scorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/extension-risk-scorer) |
 | ERC-8004 Agent Explorer | [Demo](https://erc8004-agent-explorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/erc8004-agent-explorer) |
-| Calibrated LLM Judge | [Demo](https://calibrated-llm-judge.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/calibrated-llm-judge) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 
