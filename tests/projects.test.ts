@@ -54,7 +54,7 @@ describe('featured project data', () => {
   });
 
   it('looks up projects by slug and ignores unknown slugs', () => {
-    expect(getProject('solana-rwa-dashboard')?.title).toBe('Solana RWA Dashboard');
+    expect(getProject('pq-readiness-scanner')?.title).toBe('PQ Readiness Scanner');
     expect(getProject('missing')).toBeUndefined();
   });
 

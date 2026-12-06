@@ -9,7 +9,7 @@ import {
 
 describe('matchesFilter', () => {
   const auditor = projects.find((p) => p.slug === 'supabase-rls-tester')!;
-  const explorer = projects.find((p) => p.slug === 'erc8004-agent-explorer')!;
+  const explorer = projects.find((p) => p.slug === 'crypto-price-crosscheck')!;
   it('returns every project for All', () => {
     expect(matchesFilter(auditor, 'All')).toBe(true);
     expect(matchesFilter(explorer, 'All')).toBe(true);
@@ -37,27 +37,26 @@ describe('filterProjects', () => {
   it('returns AI projects including the dual-tagged RLS tester', () => {
     const result = filterProjects(projects, 'AI').map((p) => p.slug);
     expect(result).toEqual([
+      'pq-readiness-scanner',
       'supabase-rls-tester',
       'crypto-price-crosscheck',
       'ai-contract-reviewer',
       'extension-risk-scorer',
-      'erc8004-agent-explorer',
     ]);
   });
 
   it('returns Security projects including the dual-tagged RLS tester', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['supabase-rls-tester', 'eip7702-delegation-checker', 'extension-risk-scorer']);
+    expect(result).toEqual(['pq-readiness-scanner', 'supabase-rls-tester', 'eip7702-delegation-checker', 'extension-risk-scorer']);
   });
 
-  it('returns the RWA dashboard, the delegation checker, the mining monitor, the cross-checker and the explorer for Crypto', () => {
+  it('returns the RWA dashboard, the delegation checker, the mining monitor and the cross-checker for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
     expect(result).toEqual([
       'solana-rwa-dashboard',
       'eip7702-delegation-checker',
       'btc-mining-concentration',
       'crypto-price-crosscheck',
-      'erc8004-agent-explorer',
     ]);
   });
 
@@ -72,8 +71,8 @@ describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
     expect(countByFilter(projects, 'AI')).toBe(5);
-    expect(countByFilter(projects, 'Security')).toBe(3);
-    expect(countByFilter(projects, 'Crypto')).toBe(5);
+    expect(countByFilter(projects, 'Security')).toBe(4);
+    expect(countByFilter(projects, 'Crypto')).toBe(4);
   });
 
   it('accepts only known filter ids', () => {

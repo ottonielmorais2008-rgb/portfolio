@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
 
 export const projects: Project[] = [
   {
+    slug: 'pq-readiness-scanner',
+    title: 'PQ Readiness Scanner',
+    categories: ['Security', 'AI'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Gemini'],
+    summary: 'Paste code or a public GitHub repo and find RSA, ECDSA, ECDH, P-256, secp256k1, Ed25519, X25519, DH, MD5 and SHA-1, each with a post-quantum replacement and a migration plan.',
+    description:
+      'Deterministic rules scan pasted code, or a public GitHub repository listed with the anonymous GitHub API and read in the browser, for quantum-vulnerable and weak cryptography in JavaScript, Python, Go, Java, Rust, shell, nginx, OpenSSL and Terraform. Comments are ignored. Each finding shows the file, the line, the algorithm, a risk level that ranks key exchange above signatures, and a replacement: ML-KEM, ML-DSA, SLH-DSA, hybrid X25519 plus ML-KEM, or SHA-256 and up. A short Why now section cites NIST FIPS 203, 204 and 205, NIST IR 8547 and the NSA CNSA 2.0 FAQ. The page always shows a rules-only migration plan. Free Gemini can reorder it from a serverless function, but it only sees rule names, file paths, line numbers and levels, never the code, and its answer is checked against the findings. It is an inventory to review, not an audit.',
+    liveUrl: 'https://pq-readiness-scanner.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner',
+    thumbnail: 'pq-readiness-scanner.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'solana-rwa-dashboard',
     title: 'Solana RWA Dashboard',
     categories: ['Crypto'],
@@ -111,19 +124,7 @@ export const projects: Project[] = [
     created: '2026-11',
   },
 
-  {
-    slug: 'erc8004-agent-explorer',
-    title: 'ERC-8004 Agent Explorer',
-    categories: ['Crypto', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'viem', 'Zod', 'Gemini'],
-    summary: 'Look up an ERC-8004 agent on Ethereum Sepolia or Base Sepolia and read its identity, registration file and reputation feedback.',
-    description:
-      'Enter an agent ID and pick Ethereum Sepolia or Base Sepolia. The app reads the official Identity Registry over a public RPC, with a fallback if one endpoint rate-limits, and shows the owner, agentURI and wallet. The registration file is fetched from ipfs, https or data URIs, validated with Zod, and local or private URLs are blocked. Reputation feedback is read from the official Reputation Registry. Example IDs were checked on-chain, and a short list of recent agents can be loaded. An optional button asks Gemini to summarize the data already on screen; if the model is unavailable, a local summary is used instead. The app is read-only: no wallet, no signing, no keys in the browser.',
-    liveUrl: 'https://erc8004-agent-explorer.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/erc8004-agent-explorer',
-    thumbnail: 'erc8004-agent-explorer.webp',
-    created: '2026-11',
-  },
+
 ];
 
 export const ALL_WORK_URL =
