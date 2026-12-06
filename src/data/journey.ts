@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'PQ Readiness Scanner',
+    type: 'Security / AI',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner',
+    liveUrl: 'https://pq-readiness-scanner.vercel.app',
+    thumbnails: ['pq-readiness-scanner.webp'],
+  },
+  {
     name: 'Solana RWA Dashboard',
     type: 'Crypto',
     month: 'Dec 2026',
