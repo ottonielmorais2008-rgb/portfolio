@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'uk-clean-charge-timer',
+    title: 'When to Charge?',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'Carbon Intensity API'],
+    summary: 'Finds the cleanest window in the next 48 hours of the Great Britain carbon intensity forecast for a task of your chosen length, with an accessible chart and a data table.',
+    description:
+      'The app reads the public Carbon Intensity API from National Grid ESO in the browser, with no key and no backend: the national 48-hour forecast, or the regional one for a postcode district. A sliding window of the chosen length (dishwasher 1.5 h, washing machine 2 h, EV charge 3 h or 6 h, or a custom duration) moves across the half-hourly forecast and keeps a running sum, so the scan is linear. Windows with missing values or gaps are skipped, periods already over are ignored, and ties are kept with the earliest shown first. The result compares the cleanest window with starting now. All times are shown in UK time with GMT or BST. Accessibility follows WCAG 2.1 AA: keyboard operation, visible focus, AA contrast, the highlighted window marked by an outline and a label rather than colour alone, a text description for the chart with a data table alternative, and a polite live region. axe-core runs in the Vitest suite.',
+    liveUrl: 'https://uk-clean-charge-timer.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-clean-charge-timer',
+    thumbnail: 'uk-clean-charge-timer.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'london-tube-status',
     title: 'London Underground Status',
     categories: ['Web'],
@@ -109,19 +122,6 @@ export const projects: Project[] = [
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck',
     thumbnail: 'crypto-price-crosscheck.webp',
     created: '2026-12',
-  },
-  {
-    slug: 'ai-contract-reviewer',
-    title: 'AI Contract Reviewer',
-    categories: ['AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'Paste a contract and get structured findings: the quoted clause, a risk level, a plain-language explanation and a suggested edit.',
-    description:
-      'The page opens on a clearly labelled sample freelance agreement with deliberately risky clauses, and also includes sample SaaS terms and an NDA. Paste a contract and the review returns JSON validated with Zod: each finding has a quoted span, a category, a risk level, an explanation and a suggested edit, shown as a diff. Matching clauses are highlighted in the text. Quotes are located with whitespace normalization; findings that cannot be located are marked as such. The live path calls Gemini from a serverless function; if the key is missing or the model fails, deterministic demo findings still run. This is an educational demo, not legal advice.',
-    liveUrl: 'https://ai-contract-reviewer-ruby.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer',
-    thumbnail: 'ai-contract-reviewer.webp',
-    created: '2026-11',
   },
 
 
