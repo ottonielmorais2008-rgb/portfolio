@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'When to Charge?',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/uk-clean-charge-timer',
+    liveUrl: 'https://uk-clean-charge-timer.vercel.app',
+    thumbnails: ['uk-clean-charge-timer.webp'],
+  },
+  {
     name: 'London Underground Status',
     type: 'Web app',
     month: 'Dec 2026',

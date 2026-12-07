@@ -40,7 +40,6 @@ describe('filterProjects', () => {
       'pq-readiness-scanner',
       'supabase-rls-tester',
       'crypto-price-crosscheck',
-      'ai-contract-reviewer',
     ]);
   });
 
@@ -59,9 +58,9 @@ describe('filterProjects', () => {
     ]);
   });
 
-  it('returns the London Underground Status board for Web', () => {
+  it('returns When to Charge? and the London Underground Status board for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['london-tube-status']);
+    expect(result).toEqual(['uk-clean-charge-timer', 'london-tube-status']);
   });
 
   it('does not mutate the original list', () => {
@@ -74,10 +73,10 @@ describe('filterProjects', () => {
 describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
-    expect(countByFilter(projects, 'AI')).toBe(4);
+    expect(countByFilter(projects, 'AI')).toBe(3);
     expect(countByFilter(projects, 'Security')).toBe(3);
     expect(countByFilter(projects, 'Crypto')).toBe(4);
-    expect(countByFilter(projects, 'Web')).toBe(1);
+    expect(countByFilter(projects, 'Web')).toBe(2);
   });
 
   it('accepts only known filter ids', () => {
