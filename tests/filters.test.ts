@@ -41,13 +41,12 @@ describe('filterProjects', () => {
       'supabase-rls-tester',
       'crypto-price-crosscheck',
       'ai-contract-reviewer',
-      'extension-risk-scorer',
     ]);
   });
 
   it('returns Security projects including the dual-tagged RLS tester', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['pq-readiness-scanner', 'supabase-rls-tester', 'eip7702-delegation-checker', 'extension-risk-scorer']);
+    expect(result).toEqual(['pq-readiness-scanner', 'supabase-rls-tester', 'eip7702-delegation-checker']);
   });
 
   it('returns the RWA dashboard, the delegation checker, the mining monitor and the cross-checker for Crypto', () => {
@@ -60,6 +59,11 @@ describe('filterProjects', () => {
     ]);
   });
 
+  it('returns the London Underground Status board for Web', () => {
+    const result = filterProjects(projects, 'Web').map((p) => p.slug);
+    expect(result).toEqual(['london-tube-status']);
+  });
+
   it('does not mutate the original list', () => {
     const copy = [...projects];
     filterProjects(projects, 'AI');
@@ -70,9 +74,10 @@ describe('filterProjects', () => {
 describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
-    expect(countByFilter(projects, 'AI')).toBe(5);
-    expect(countByFilter(projects, 'Security')).toBe(4);
+    expect(countByFilter(projects, 'AI')).toBe(4);
+    expect(countByFilter(projects, 'Security')).toBe(3);
     expect(countByFilter(projects, 'Crypto')).toBe(4);
+    expect(countByFilter(projects, 'Web')).toBe(1);
   });
 
   it('accepts only known filter ids', () => {

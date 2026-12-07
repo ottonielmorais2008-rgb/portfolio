@@ -1,4 +1,4 @@
-import type { FilterId, Project } from '../data/projects';
+import { CATEGORIES, type FilterId, type Project } from '../data/projects';
 
 export function matchesFilter(project: Project, filter: FilterId): boolean {
   if (filter === 'All') return true;
@@ -17,5 +17,5 @@ export function countByFilter(
 }
 
 export function isFilterId(value: string): value is FilterId {
-  return value === 'All' || value === 'AI' || value === 'Security' || value === 'Crypto';
+  return value === 'All' || (CATEGORIES as readonly string[]).includes(value);
 }

@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| London Underground Status | [Demo](https://london-tube-status-six.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/london-tube-status) |
 | PQ Readiness Scanner | [Demo](https://pq-readiness-scanner.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner) |
 | Solana RWA Dashboard | [Demo](https://solana-rwa-dashboard.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard) |
 | Supabase RLS Tester | [Demo](https://supabase-rls-tester.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/supabase-rls-tester) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | Bitcoin Mining Concentration Monitor | [Demo](https://btc-mining-concentration.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration) |
 | Crypto Price Cross-Checker | [Demo](https://crypto-price-crosscheck.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck) |
 | AI Contract Reviewer | [Demo](https://ai-contract-reviewer-ruby.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer) |
-| Extension Risk Scorer | [Demo](https://extension-risk-scorer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/extension-risk-scorer) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 

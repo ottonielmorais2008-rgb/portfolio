@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'London Underground Status',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/london-tube-status',
+    liveUrl: 'https://london-tube-status-six.vercel.app',
+    thumbnails: ['london-tube-status.webp'],
+  },
+  {
     name: 'PQ Readiness Scanner',
     type: 'Security / AI',
     month: 'Dec 2026',
