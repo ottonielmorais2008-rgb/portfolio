@@ -1,4 +1,4 @@
-export const CATEGORIES = ['AI', 'Security', 'Crypto'] as const;
+export const CATEGORIES = ['AI', 'Security', 'Crypto', 'Web'] as const;
 
 export type Category = (typeof CATEGORIES)[number];
 export type FilterId = 'All' | Category;
@@ -16,9 +16,22 @@ export interface Project {
   created: string;
 }
 
-export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto'];
+export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
+  {
+    slug: 'london-tube-status',
+    title: 'London Underground Status',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'TfL API'],
+    summary: 'Live status of the 11 London Underground lines from the public TfL API, built with WCAG 2.1 AA as an explicit goal and checked by automated axe-core tests.',
+    description:
+      'The board reads the public TfL Unified API in the browser, with no key and no backend, and shows each line\'s current status plus the TfL reason when a line is disrupted. A Refresh button, auto-refresh every 60 seconds that can be switched off, and the last-updated time in London time keep it current. Search and an Only disrupted lines filter narrow the list. Loading, network and HTTP errors, empty data and no filter matches each have a clear message, and if a refresh fails the last good data stays on screen. Accessibility was a goal from the start: semantic landmarks, a skip link, keyboard-only operation, a visible focus ring, AA colour contrast, status text and icons instead of colour alone, a polite live region for updates and reduced-motion support. axe-core runs in the Vitest suite on four UI states, and a separate test checks the contrast of the colour tokens.',
+    liveUrl: 'https://london-tube-status-six.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/london-tube-status',
+    thumbnail: 'london-tube-status.webp',
+    created: '2026-12',
+  },
   {
     slug: 'pq-readiness-scanner',
     title: 'PQ Readiness Scanner',
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://ai-contract-reviewer-ruby.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/ai-contract-reviewer',
     thumbnail: 'ai-contract-reviewer.webp',
-    created: '2026-11',
-  },
-  {
-    slug: 'extension-risk-scorer',
-    title: 'Extension Risk Scorer',
-    categories: ['AI', 'Security'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'Paste a browser extension manifest.json and get a 0-100 risk score, with each finding tied to the exact field.',
-    description:
-      'The page opens on an intentionally over-privileged example manifest, clearly labelled as an example, with a low-risk theme toggle and a medium-risk mail helper available as well. Paste a Manifest V2 or V3 document and a deterministic rules engine flags patterns such as broad host access, cookies, webRequest, scripting, debugger access and unsafe CSP, each with a severity and the exact field as evidence. The output is a 0-100 score. Manifests are validated with Zod in a tolerant way, so extra fields are kept and parse issues are reported instead of failing the whole document. An optional button asks Gemini to explain the score already on screen; if the key is missing or the model fails, a local summary is used instead. This reviews the manifest only, not the extension\'s code.',
-    liveUrl: 'https://extension-risk-scorer.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/extension-risk-scorer',
-    thumbnail: 'extension-risk-scorer.webp',
     created: '2026-11',
   },
 
