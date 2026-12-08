@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| UK Food Hygiene Checker | [Demo](https://uk-food-hygiene-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker) |
 | When to Charge? | [Demo](https://uk-clean-charge-timer.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/uk-clean-charge-timer) |
 | London Underground Status | [Demo](https://london-tube-status-six.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/london-tube-status) |
 | PQ Readiness Scanner | [Demo](https://pq-readiness-scanner.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | Supabase RLS Tester | [Demo](https://supabase-rls-tester.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/supabase-rls-tester) |
 | EIP-7702 Delegation Checker | [Demo](https://eip7702-delegation-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker) |
 | Bitcoin Mining Concentration Monitor | [Demo](https://btc-mining-concentration.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration) |
-| Crypto Price Cross-Checker | [Demo](https://crypto-price-crosscheck.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 
