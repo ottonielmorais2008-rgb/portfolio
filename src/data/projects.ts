@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'uk-food-hygiene-checker',
+    title: 'UK Food Hygiene Checker',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'FSA Ratings API'],
+    summary: 'Search UK restaurants and takeaways by name and town and see the official Food Standards Agency hygiene rating, address and inspection date.',
+    description:
+      'The app calls the public Food Standards Agency Ratings API from the browser, with no key and no backend. It shows both UK schemes: the 0 to 5 score used in England, Wales and Northern Ireland and the Pass or Improvement Required outcome used in Scotland, plus Awaiting Inspection and Exempt. The API layer is built to fail gracefully: debounced search, stale requests cancelled with AbortController, a 10 second timeout, typed errors for network failures, rate limits, server errors and unreadable responses, a retry where it can help, and Load more paging that keeps the results already shown. Accessibility follows WCAG 2.1 AA: labelled form, a live region that announces the result count, keyboard operation, and every rating shown as text rather than colour alone. 49 Vitest tests cover the API with a mocked fetch and the UI, with axe-core, and axe-core also passes with no violations on the live page.',
+    liveUrl: 'https://uk-food-hygiene-checker.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker',
+    thumbnail: 'uk-food-hygiene-checker.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'uk-clean-charge-timer',
     title: 'When to Charge?',
     categories: ['Web'],
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://btc-mining-concentration.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/btc-mining-concentration',
     thumbnail: 'btc-mining-concentration.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'crypto-price-crosscheck',
-    title: 'Crypto Price Cross-Checker',
-    categories: ['Crypto', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Zod', 'Gemini'],
-    summary: 'Compare a token\'s USD price across CoinGecko, Pyth Hermes and Coinbase, and flag a spread, a stale quote or a source that failed.',
-    description:
-      'The app fetches a token\'s USD price from three public sources and shows an evidence table with each price, timestamp and deviation from the median. You can change the spread threshold (default 0.5%) and how old a quote may be before it is marked stale. Gemini is asked for a short consistency comment only when every source is fresh and the spread is inside the threshold; otherwise the comment is refused and the reasons stay on screen. If the key is missing or the model fails, a local comment is used instead, still only when the sources agree. The app is read-only: no wallet, no signing, no keys in the browser. This is a consistency check, not trading advice.',
-    liveUrl: 'https://crypto-price-crosscheck.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/crypto-price-crosscheck',
-    thumbnail: 'crypto-price-crosscheck.webp',
     created: '2026-12',
   },
 

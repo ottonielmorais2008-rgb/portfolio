@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'UK Food Hygiene Checker',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker',
+    liveUrl: 'https://uk-food-hygiene-checker.vercel.app',
+    thumbnails: ['uk-food-hygiene-checker.webp'],
+  },
+  {
     name: 'When to Charge?',
     type: 'Web app',
     month: 'Dec 2026',
