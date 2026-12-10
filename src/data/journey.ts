@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Stock Manager with Owner and Staff Roles',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/stock-manager-rbac',
+    liveUrl: 'https://stock-manager-rbac.vercel.app',
+    thumbnails: ['stock-manager-rbac.webp'],
+  },
+  {
     name: 'UK Food Hygiene Checker',
     type: 'Web app',
     month: 'Dec 2026',

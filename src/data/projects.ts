@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'stock-manager-rbac',
+    title: 'Stock Manager with Owner and Staff Roles',
+    categories: ['Web', 'Security'],
+    stack: ['React', 'TypeScript', 'Vite', 'Supabase', 'Postgres RLS', 'Vitest', 'axe-core'],
+    summary: 'A stock manager for a small bakery where the owner manages products and low-stock thresholds and staff record stock in and out, with both roles enforced by Postgres Row Level Security.',
+    description:
+      'Users sign in with Supabase Auth and get the owner or staff role from a profiles table that no client can write to. Row Level Security policies, backed by security-definer helper functions in an unexposed schema, let staff read stock and record movements while only the owner can create, edit or delete products and change thresholds. Column privileges stop anyone, including the owner, from setting a quantity directly: every change goes through a trigger that locks the row, blocks negative stock and writes an append-only audit trail of who did what and when. The app shows in-app low-stock alerts and exports products and movements to CSV with formula-injection protection. 32 Vitest tests cover the logic and both role dashboards with axe-core, and 18 integration tests run against the live database to prove that staff cannot edit products or thresholds and that anonymous visitors see nothing. Public demo accounts for both roles are in the README, and the demo data resets every night with pg_cron.',
+    liveUrl: 'https://stock-manager-rbac.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/stock-manager-rbac',
+    thumbnail: 'stock-manager-rbac.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'uk-food-hygiene-checker',
     title: 'UK Food Hygiene Checker',
     categories: ['Web'],
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://eip7702-delegation-checker.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker',
     thumbnail: 'eip7702-delegation-checker.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'btc-mining-concentration',
-    title: 'Bitcoin Mining Concentration Monitor',
-    categories: ['Crypto'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'mempool.space'],
-    summary: 'See which mining pools found the latest Bitcoin blocks over 24 hours and one week, get an alert when one pool passes 50%, and see how few pools hold a majority.',
-    description:
-      'The app reads public mining statistics from the keyless mempool.space API and charts each pool\'s share of blocks for the last 24 hours and the last week on a fixed 0 to 100% scale with a marked 50% line. A banner raises an alert when any single pool is strictly above 50% in either window, and the app counts the fewest pools whose shares add up to a majority. The share, majority and threshold logic is a separate pure module with unit tests, including the exact 50% boundary. Loading, network errors, malformed responses and empty data each have their own honest state. It is read-only: no wallet, no signing, no keys. Pool shares are a noisy proxy for hashrate, so this is an educational view, not a security rating.',
-    liveUrl: 'https://btc-mining-concentration.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/btc-mining-concentration',
-    thumbnail: 'btc-mining-concentration.webp',
     created: '2026-12',
   },
 
