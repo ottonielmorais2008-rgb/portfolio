@@ -42,23 +42,22 @@ describe('filterProjects', () => {
     ]);
   });
 
-  it('returns Security projects including the dual-tagged RLS tester', () => {
+  it('returns Security projects including the dual-tagged stock manager and RLS tester', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['pq-readiness-scanner', 'supabase-rls-tester', 'eip7702-delegation-checker']);
+    expect(result).toEqual(['stock-manager-rbac', 'pq-readiness-scanner', 'supabase-rls-tester', 'eip7702-delegation-checker']);
   });
 
-  it('returns the RWA dashboard, the delegation checker and the mining monitor for Crypto', () => {
+  it('returns the RWA dashboard and the delegation checker for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
     expect(result).toEqual([
       'solana-rwa-dashboard',
       'eip7702-delegation-checker',
-      'btc-mining-concentration',
     ]);
   });
 
-  it('returns the UK Food Hygiene Checker, When to Charge? and the London Underground Status board for Web', () => {
+  it('returns the stock manager, the UK Food Hygiene Checker, When to Charge? and the London Underground Status board for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-food-hygiene-checker', 'uk-clean-charge-timer', 'london-tube-status']);
+    expect(result).toEqual(['stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer', 'london-tube-status']);
   });
 
   it('does not mutate the original list', () => {
@@ -72,9 +71,9 @@ describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
     expect(countByFilter(projects, 'AI')).toBe(2);
-    expect(countByFilter(projects, 'Security')).toBe(3);
-    expect(countByFilter(projects, 'Crypto')).toBe(3);
-    expect(countByFilter(projects, 'Web')).toBe(3);
+    expect(countByFilter(projects, 'Security')).toBe(4);
+    expect(countByFilter(projects, 'Crypto')).toBe(2);
+    expect(countByFilter(projects, 'Web')).toBe(4);
   });
 
   it('accepts only known filter ids', () => {
