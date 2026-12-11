@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'UK Flood Alerts',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/uk-flood-alerts',
+    liveUrl: 'https://uk-flood-alerts.vercel.app',
+    thumbnails: ['uk-flood-alerts.webp'],
+  },
+  {
     name: 'Stock Manager with Owner and Staff Roles',
     type: 'Web app',
     month: 'Dec 2026',
