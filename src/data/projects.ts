@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'uk-flood-alerts',
+    title: 'UK Flood Alerts',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'Environment Agency API'],
+    summary: 'Live flood warnings for England with their severity, plus river-level stations whose latest reading is compared with the station\'s typical range, with clear states for slow, failing or offline data.',
+    description:
+      'The dashboard reads the keyless Environment Agency flood-monitoring API straight from the browser and lists every current flood warning and alert for England. Severity is shown as text, an icon shape and a colour, never colour alone, and warnings can be filtered by severity, searched by area or county, or used to find river-level stations nearby. For a station it compares the latest reading with the typical range published by the API and draws the last 24 hours. Every request uses AbortController with a timeout, so loading, empty, error and timeout states are explicit, a failed refresh keeps the previous data on screen, and suspended stations, stale readings and missing typical ranges are shown clearly instead of crashing. 95 Vitest tests run against mocked fetch with real saved API responses, axe-core passes in 13 app states, and a separate axe run on the deployed page found no violations in 11 states. It is not an official warning service and links to GOV.UK check for flooding.',
+    liveUrl: 'https://uk-flood-alerts.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-flood-alerts',
+    thumbnail: 'uk-flood-alerts.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'stock-manager-rbac',
     title: 'Stock Manager with Owner and Staff Roles',
     categories: ['Web', 'Security'],
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://supabase-rls-tester.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/supabase-rls-tester',
     thumbnail: 'supabase-rls-tester.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'eip7702-delegation-checker',
-    title: 'EIP-7702 Delegation Checker',
-    categories: ['Crypto', 'Security'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'viem'],
-    summary: 'Paste an EVM address and see whether it is a plain account, a wallet that has delegated to a contract with EIP-7702, or a regular smart contract, on Ethereum, Base or BNB Chain.',
-    description:
-      'The app reads an account\'s code with eth_getCode through a keyless public RPC using viem. Empty code is an EOA, exactly 23 bytes starting 0xef0100 is a delegated EOA, and anything else is a contract, so delegated wallets are no longer mislabelled as contracts. For a delegated account it shows the 20-byte delegate with an explorer link, checks whether the delegate holds code, and warns when the delegate is on a public sweeper list (SweepCheck, CC BY 4.0). It also explains in plain English how to revoke a delegation by signing an authorization that points to the zero address. The classification logic is a pure module covered by unit tests with a mocked RPC. It is read-only: no wallet connection, no signing, no keys. A delegate missing from the list is not proof of safety, so this is an educational tool, not a security audit.',
-    liveUrl: 'https://eip7702-delegation-checker.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker',
-    thumbnail: 'eip7702-delegation-checker.webp',
     created: '2026-12',
   },
 
