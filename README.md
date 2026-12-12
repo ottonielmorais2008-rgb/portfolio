@@ -12,6 +12,7 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 
 | Project | Live | Source |
 | --- | --- | --- |
+| UK Wildlife Records | [Demo](https://uk-wildlife-records.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/uk-wildlife-records) |
 | UK Flood Alerts | [Demo](https://uk-flood-alerts.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/uk-flood-alerts) |
 | Stock Manager with Owner and Staff Roles | [Demo](https://stock-manager-rbac.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/stock-manager-rbac) |
 | UK Food Hygiene Checker | [Demo](https://uk-food-hygiene-checker.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker) |
@@ -19,7 +20,6 @@ The page is a static Vite + TypeScript build with Lenis inertial scrolling and G
 | London Underground Status | [Demo](https://london-tube-status-six.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/london-tube-status) |
 | PQ Readiness Scanner | [Demo](https://pq-readiness-scanner.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner) |
 | Solana RWA Dashboard | [Demo](https://solana-rwa-dashboard.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard) |
-| Supabase RLS Tester | [Demo](https://supabase-rls-tester.vercel.app) | [Repo](https://github.com/ottonielmorais2008-rgb/supabase-rls-tester) |
 
 [All public repositories](https://github.com/ottonielmorais2008-rgb?tab=repositories)
 

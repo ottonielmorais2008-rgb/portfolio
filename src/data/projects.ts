@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'uk-wildlife-records',
+    title: 'UK Wildlife Records',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Leaflet', 'Vitest', 'axe-core', 'GBIF API'],
+    summary: 'Search any species by common or scientific name and see where it has been recorded in the UK, on an accessible map and list, with the date, dataset, record type and licence of every record.',
+    description:
+      'The app reads the keyless GBIF API straight from the browser. A search runs a common-name lookup, a scientific-name match and a full-text search of UK records together, then ranks every candidate by its number of UK records in one faceted request, so "robin" finds the European Robin and "hedgehog" the West European Hedgehog. Records (country GB, with coordinates, 100 per request, up to 500) appear on a Leaflet map with OpenStreetMap tiles, or in a list view that is a full alternative to the map, each with its date, dataset, type of record and licence, and a link to the record on gbif.org. The page says clearly that a record is not proof the species is there today. Every request has a timeout and is cancelled when it is replaced, so loading, empty, error and retry states are explicit, and a failed "load more" keeps the records already shown. 83 Vitest tests run against mocked GBIF responses, axe-core passes in 12 app states, and a separate axe run on the deployed page found no violations in 12 states.',
+    liveUrl: 'https://uk-wildlife-records.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-wildlife-records',
+    thumbnail: 'uk-wildlife-records.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'uk-flood-alerts',
     title: 'UK Flood Alerts',
     categories: ['Web'],
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://solana-rwa-dashboard.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard',
     thumbnail: 'solana-rwa-dashboard.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'supabase-rls-tester',
-    title: 'Supabase RLS Tester',
-    categories: ['Security', 'AI'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Supabase', 'Gemini'],
-    summary: 'Signs in as an anonymous visitor, the owner of a note and another user, tries to read, insert, update and delete the note on two demo Supabase tables, and shows a pass/fail matrix of expected versus actual access.',
-    description:
-      'Row Level Security that is switched on is not always protecting anything. A Vercel serverless function signs in two throwaway demo accounts and the anon role, then probes a deliberately broken table (RLS on, but a policy that allows everything) and an owner-only table whose policies compare owner_id with auth.uid(). Each write is verified by reading the row back as the owner, because PostgREST answers a blocked update or delete with a normal success and zero rows, and every test row is removed after the run. The broken table shows 8 data leaks out of 12 checks; the fixed one passes all 12. For each failure, Gemini (free tier) explains the problem in plain English and suggests the SQL policy fix; the reply is validated with Zod and replaced by a clearly labelled built-in explanation if it is unusable. Credentials stay in server-side environment variables, no service role key is used, and the schema and policies are versioned as SQL migrations.',
-    liveUrl: 'https://supabase-rls-tester.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/supabase-rls-tester',
-    thumbnail: 'supabase-rls-tester.webp',
     created: '2026-12',
   },
 

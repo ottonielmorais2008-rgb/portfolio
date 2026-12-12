@@ -8,7 +8,7 @@ import {
 } from '../src/lib/filters';
 
 describe('matchesFilter', () => {
-  const auditor = projects.find((p) => p.slug === 'supabase-rls-tester')!;
+  const auditor = projects.find((p) => p.slug === 'pq-readiness-scanner')!;
   const explorer = projects.find((p) => p.slug === 'solana-rwa-dashboard')!;
   it('returns every project for All', () => {
     expect(matchesFilter(auditor, 'All')).toBe(true);
@@ -34,17 +34,14 @@ describe('filterProjects', () => {
     expect(filterProjects(projects, 'All')).toHaveLength(8);
   });
 
-  it('returns AI projects including the dual-tagged RLS tester', () => {
+  it('returns the dual-tagged PQ Readiness Scanner for AI', () => {
     const result = filterProjects(projects, 'AI').map((p) => p.slug);
-    expect(result).toEqual([
-      'pq-readiness-scanner',
-      'supabase-rls-tester',
-    ]);
+    expect(result).toEqual(['pq-readiness-scanner']);
   });
 
-  it('returns Security projects including the dual-tagged stock manager and RLS tester', () => {
+  it('returns Security projects including the dual-tagged stock manager and PQ Readiness Scanner', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['stock-manager-rbac', 'pq-readiness-scanner', 'supabase-rls-tester']);
+    expect(result).toEqual(['stock-manager-rbac', 'pq-readiness-scanner']);
   });
 
   it('returns only the RWA dashboard for Crypto', () => {
@@ -52,9 +49,9 @@ describe('filterProjects', () => {
     expect(result).toEqual(['solana-rwa-dashboard']);
   });
 
-  it('returns UK Flood Alerts, the stock manager, the UK Food Hygiene Checker, When to Charge? and the London Underground Status board for Web', () => {
+  it('returns UK Wildlife Records, UK Flood Alerts, the stock manager, the UK Food Hygiene Checker, When to Charge? and the London Underground Status board for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer', 'london-tube-status']);
+    expect(result).toEqual(['uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer', 'london-tube-status']);
   });
 
   it('does not mutate the original list', () => {
@@ -67,10 +64,10 @@ describe('filterProjects', () => {
 describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
-    expect(countByFilter(projects, 'AI')).toBe(2);
-    expect(countByFilter(projects, 'Security')).toBe(3);
+    expect(countByFilter(projects, 'AI')).toBe(1);
+    expect(countByFilter(projects, 'Security')).toBe(2);
     expect(countByFilter(projects, 'Crypto')).toBe(1);
-    expect(countByFilter(projects, 'Web')).toBe(5);
+    expect(countByFilter(projects, 'Web')).toBe(6);
   });
 
   it('accepts only known filter ids', () => {
