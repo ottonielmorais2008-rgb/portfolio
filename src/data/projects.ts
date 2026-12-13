@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
 
 export const projects: Project[] = [
   {
+    slug: 'uk-working-days',
+    title: 'UK Working Days Counter',
+    categories: ['Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'GOV.UK Frontend', 'Vitest', 'axe-core', 'GOV.UK Bank Holidays API'],
+    summary: 'Count the working days between two dates, or find the date a number of working days after a start date, leaving out weekends and the bank holidays of England and Wales, Scotland or Northern Ireland, with the excluded holidays listed.',
+    description:
+      'The app reads the official GOV.UK bank holidays data straight from the browser and falls back to a bundled copy, with a visible "data as of" note and a retry button, if GOV.UK is slow, unreachable or sends something unexpected. Dates are plain integers converted with civil-date arithmetic and never a JavaScript Date, so the viewer\'s time zone cannot move an answer by a day, and a test runs the same cases in seven time zones. Both ends of a range can be counted or left out, substitute holidays such as Boxing Day on Monday 28 December 2026 are handled, and dates outside the data show a clear warning instead of a silently wrong number. The interface follows GOV.UK Design System patterns (date input, radios with conditional reveal, error summary, summary list) with WCAG 2.1 AA as the goal. 173 Vitest tests cover the date logic, validation, failure handling and the interface, axe-core passes in 13 app states, and a separate axe run on the deployed page found no violations in 16 states. It is an independent project, not a GOV.UK service.',
+    liveUrl: 'https://uk-working-days-five.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-working-days',
+    thumbnail: 'uk-working-days.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'uk-wildlife-records',
     title: 'UK Wildlife Records',
     categories: ['Web'],
@@ -82,19 +95,6 @@ export const projects: Project[] = [
     liveUrl: 'https://uk-clean-charge-timer.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-clean-charge-timer',
     thumbnail: 'uk-clean-charge-timer.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'london-tube-status',
-    title: 'London Underground Status',
-    categories: ['Web'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'TfL API'],
-    summary: 'Live status of the 11 London Underground lines from the public TfL API, built with WCAG 2.1 AA as an explicit goal and checked by automated axe-core tests.',
-    description:
-      'The board reads the public TfL Unified API in the browser, with no key and no backend, and shows each line\'s current status plus the TfL reason when a line is disrupted. A Refresh button, auto-refresh every 60 seconds that can be switched off, and the last-updated time in London time keep it current. Search and an Only disrupted lines filter narrow the list. Loading, network and HTTP errors, empty data and no filter matches each have a clear message, and if a refresh fails the last good data stays on screen. Accessibility was a goal from the start: semantic landmarks, a skip link, keyboard-only operation, a visible focus ring, AA colour contrast, status text and icons instead of colour alone, a polite live region for updates and reduced-motion support. axe-core runs in the Vitest suite on four UI states, and a separate test checks the contrast of the colour tokens.',
-    liveUrl: 'https://london-tube-status-six.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/london-tube-status',
-    thumbnail: 'london-tube-status.webp',
     created: '2026-12',
   },
   {
