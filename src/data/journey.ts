@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'UK Working Days Counter',
+    type: 'Web app',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/uk-working-days',
+    liveUrl: 'https://uk-working-days-five.vercel.app',
+    thumbnails: ['uk-working-days.webp'],
+  },
+  {
     name: 'UK Wildlife Records',
     type: 'Web app',
     month: 'Dec 2026',

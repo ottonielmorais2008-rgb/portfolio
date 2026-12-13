@@ -49,9 +49,9 @@ describe('filterProjects', () => {
     expect(result).toEqual(['solana-rwa-dashboard']);
   });
 
-  it('returns UK Wildlife Records, UK Flood Alerts, the stock manager, the UK Food Hygiene Checker, When to Charge? and the London Underground Status board for Web', () => {
+  it('returns the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts, the stock manager, the UK Food Hygiene Checker and When to Charge? for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer', 'london-tube-status']);
+    expect(result).toEqual(['uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer']);
   });
 
   it('does not mutate the original list', () => {
