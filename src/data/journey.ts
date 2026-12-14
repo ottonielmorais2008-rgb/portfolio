@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'UK ISP Network Explorer',
+    type: 'Networking / Web',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/uk-isp-network-explorer',
+    liveUrl: 'https://uk-isp-network-explorer.vercel.app',
+    thumbnails: ['uk-isp-network-explorer.webp'],
+  },
+  {
     name: 'UK Working Days Counter',
     type: 'Web app',
     month: 'Dec 2026',

@@ -49,9 +49,14 @@ describe('filterProjects', () => {
     expect(result).toEqual(['solana-rwa-dashboard']);
   });
 
-  it('returns the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts, the stock manager, the UK Food Hygiene Checker and When to Charge? for Web', () => {
+  it('returns only the UK ISP Network Explorer for Networking', () => {
+    const result = filterProjects(projects, 'Networking').map((p) => p.slug);
+    expect(result).toEqual(['uk-isp-network-explorer']);
+  });
+
+  it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts, the stock manager and the UK Food Hygiene Checker for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker', 'uk-clean-charge-timer']);
+    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker']);
   });
 
   it('does not mutate the original list', () => {
@@ -67,6 +72,7 @@ describe('countByFilter and isFilterId', () => {
     expect(countByFilter(projects, 'AI')).toBe(1);
     expect(countByFilter(projects, 'Security')).toBe(2);
     expect(countByFilter(projects, 'Crypto')).toBe(1);
+    expect(countByFilter(projects, 'Networking')).toBe(1);
     expect(countByFilter(projects, 'Web')).toBe(6);
   });
 
