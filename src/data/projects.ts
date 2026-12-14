@@ -1,4 +1,4 @@
-export const CATEGORIES = ['AI', 'Security', 'Crypto', 'Web'] as const;
+export const CATEGORIES = ['AI', 'Security', 'Crypto', 'Networking', 'Web'] as const;
 
 export type Category = (typeof CATEGORIES)[number];
 export type FilterId = 'All' | Category;
@@ -16,9 +16,22 @@ export interface Project {
   created: string;
 }
 
-export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Web'];
+export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Networking', 'Web'];
 
 export const projects: Project[] = [
+  {
+    slug: 'uk-isp-network-explorer',
+    title: 'UK ISP Network Explorer',
+    categories: ['Networking', 'Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'GOV.UK Frontend', 'Vitest', 'axe-core', 'RIPEstat Data API'],
+    summary: 'How BT, Virgin Media, Sky and Vodafone UK connect to the internet: announced IPv4 and IPv6 prefixes, BGP visibility across RIPE RIS peers and neighbouring networks, live from the RIPEstat Data API, with a comparison view and a plain-English guide to ASNs and BGP.',
+    description:
+      'The app calls four RIPEstat data calls straight from the browser (as-overview, routing-status, announced-prefixes and asn-neighbours) after checking that the API allows cross-origin requests, so it needs no server. Each AS number was verified against RIPEstat before being added. Every figure is what the API returned, labelled with its data time, and nothing is hardcoded. Each section loads on its own with a timeout and cancellation. If RIPEstat fails, that section falls back to a saved copy of real data with a clear "Saved copy" label, the date and the reason, and a Try again button re-asks only for what is not live. A comparison table sets the four providers side by side, and an explainer covers autonomous systems, prefixes, BGP, visibility and upstream and downstream neighbours in plain English. 106 Vitest tests run against real saved RIPEstat answers, axe-core passes in 12 app states, and a separate axe run on the deployed site found no violations in 16 states, including simulated outages and a 375 px screen.',
+    liveUrl: 'https://uk-isp-network-explorer.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-isp-network-explorer',
+    thumbnail: 'uk-isp-network-explorer.webp',
+    created: '2026-12',
+  },
   {
     slug: 'uk-working-days',
     title: 'UK Working Days Counter',
@@ -82,19 +95,6 @@ export const projects: Project[] = [
     liveUrl: 'https://uk-food-hygiene-checker.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker',
     thumbnail: 'uk-food-hygiene-checker.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'uk-clean-charge-timer',
-    title: 'When to Charge?',
-    categories: ['Web'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'Carbon Intensity API'],
-    summary: 'Finds the cleanest window in the next 48 hours of the Great Britain carbon intensity forecast for a task of your chosen length, with an accessible chart and a data table.',
-    description:
-      'The app reads the public Carbon Intensity API from National Grid ESO in the browser, with no key and no backend: the national 48-hour forecast, or the regional one for a postcode district. A sliding window of the chosen length (dishwasher 1.5 h, washing machine 2 h, EV charge 3 h or 6 h, or a custom duration) moves across the half-hourly forecast and keeps a running sum, so the scan is linear. Windows with missing values or gaps are skipped, periods already over are ignored, and ties are kept with the earliest shown first. The result compares the cleanest window with starting now. All times are shown in UK time with GMT or BST. Accessibility follows WCAG 2.1 AA: keyboard operation, visible focus, AA contrast, the highlighted window marked by an outline and a label rather than colour alone, a text description for the chart with a data table alternative, and a polite live region. axe-core runs in the Vitest suite.',
-    liveUrl: 'https://uk-clean-charge-timer.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-clean-charge-timer',
-    thumbnail: 'uk-clean-charge-timer.webp',
     created: '2026-12',
   },
   {
