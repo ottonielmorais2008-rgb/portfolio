@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Networki
 
 export const projects: Project[] = [
   {
+    slug: 'email-spoofing-checker',
+    title: 'Email Spoofing Checker',
+    categories: ['Security', 'Networking'],
+    stack: ['React', 'TypeScript', 'Vite', 'GOV.UK Frontend', 'Vitest', 'axe-core', 'Cloudflare DNS-over-HTTPS'],
+    summary: 'Check whether a domain is protected against email spoofing: reads its SPF, DMARC and DKIM records from DNS, validates them and gives a score with plain-English fixes based on NCSC anti-spoofing guidance.',
+    description:
+      'The app reads TXT records for SPF (at the domain), DMARC (at _dmarc) and, when a selector is given, DKIM (at selector._domainkey) through Cloudflare DNS-over-HTTPS, which needs no key and allows cross-origin requests from the browser, plus MX records to spot domains that do not receive mail. SPF is checked for a single valid record, syntax, the all qualifier and the 10 DNS lookup limit, counted by following include and redirect; DMARC for p, sp, pct, rua, adkim and aspf; DKIM for a published key, its type, a revoked key and the estimated key size. Points per record are scaled to 100 and turned into a letter from A to F, with findings labelled Good, Needs attention, Problem or Information and fixes written in plain English. DNS errors show an error with Try again instead of a result built from missing data. 162 Vitest tests run against real saved Cloudflare answers, axe-core passes in 8 app states in jsdom, and a separate axe run on the deployed site found no violations in 14 states. It is an independent project, not an NCSC service.',
+    liveUrl: 'https://email-spoofing-checker.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/email-spoofing-checker',
+    thumbnail: 'email-spoofing-checker.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'uk-isp-network-explorer',
     title: 'UK ISP Network Explorer',
     categories: ['Networking', 'Web'],
@@ -82,19 +95,6 @@ export const projects: Project[] = [
     liveUrl: 'https://stock-manager-rbac.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/stock-manager-rbac',
     thumbnail: 'stock-manager-rbac.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'uk-food-hygiene-checker',
-    title: 'UK Food Hygiene Checker',
-    categories: ['Web'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'FSA Ratings API'],
-    summary: 'Search UK restaurants and takeaways by name and town and see the official Food Standards Agency hygiene rating, address and inspection date.',
-    description:
-      'The app calls the public Food Standards Agency Ratings API from the browser, with no key and no backend. It shows both UK schemes: the 0 to 5 score used in England, Wales and Northern Ireland and the Pass or Improvement Required outcome used in Scotland, plus Awaiting Inspection and Exempt. The API layer is built to fail gracefully: debounced search, stale requests cancelled with AbortController, a 10 second timeout, typed errors for network failures, rate limits, server errors and unreadable responses, a retry where it can help, and Load more paging that keeps the results already shown. Accessibility follows WCAG 2.1 AA: labelled form, a live region that announces the result count, keyboard operation, and every rating shown as text rather than colour alone. 49 Vitest tests cover the API with a mocked fetch and the UI, with axe-core, and axe-core also passes with no violations on the live page.',
-    liveUrl: 'https://uk-food-hygiene-checker.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-food-hygiene-checker',
-    thumbnail: 'uk-food-hygiene-checker.webp',
     created: '2026-12',
   },
   {
