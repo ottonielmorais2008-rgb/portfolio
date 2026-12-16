@@ -39,9 +39,9 @@ describe('filterProjects', () => {
     expect(result).toEqual(['pq-readiness-scanner']);
   });
 
-  it('returns Security projects including the dual-tagged stock manager and PQ Readiness Scanner', () => {
+  it('returns Security projects including the Email Spoofing Checker and PQ Readiness Scanner', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['email-spoofing-checker', 'stock-manager-rbac', 'pq-readiness-scanner']);
+    expect(result).toEqual(['cyber-essentials-readiness', 'email-spoofing-checker', 'pq-readiness-scanner']);
   });
 
   it('returns only the RWA dashboard for Crypto', () => {
@@ -54,9 +54,9 @@ describe('filterProjects', () => {
     expect(result).toEqual(['email-spoofing-checker', 'uk-isp-network-explorer']);
   });
 
-  it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts and the stock manager for Web', () => {
+  it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records and UK Flood Alerts for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac']);
+    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts']);
   });
 
   it('does not mutate the original list', () => {
@@ -73,7 +73,7 @@ describe('countByFilter and isFilterId', () => {
     expect(countByFilter(projects, 'Security')).toBe(3);
     expect(countByFilter(projects, 'Crypto')).toBe(1);
     expect(countByFilter(projects, 'Networking')).toBe(2);
-    expect(countByFilter(projects, 'Web')).toBe(5);
+    expect(countByFilter(projects, 'Web')).toBe(4);
   });
 
   it('accepts only known filter ids', () => {
