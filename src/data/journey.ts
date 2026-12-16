@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Cyber Essentials Readiness Checker',
+    type: 'Security',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/cyber-essentials-readiness',
+    liveUrl: 'https://cyber-essentials-readiness.vercel.app',
+    thumbnails: ['cyber-essentials-readiness.webp'],
+  },
+  {
     name: 'Email Spoofing Checker',
     type: 'Security / Networking',
     month: 'Dec 2026',

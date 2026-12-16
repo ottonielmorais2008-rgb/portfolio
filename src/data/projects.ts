@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Networki
 
 export const projects: Project[] = [
   {
+    slug: 'cyber-essentials-readiness',
+    title: 'Cyber Essentials Readiness Checker',
+    categories: ['Security'],
+    stack: ['React', 'TypeScript', 'Vite', 'GOV.UK Frontend', 'Vitest', 'axe-core'],
+    summary: 'Answer 32 questions on the five NCSC Cyber Essentials controls and get a gap report ordered by priority, in plain English, with the quoted requirement and a fix for each gap, downloadable as Markdown.',
+    description:
+      'The questions are based on the NCSC document Cyber Essentials: Requirements for IT Infrastructure v3.3, linked from the NCSC Cyber Essentials overview. Each question rewords one requirement in plain English, and the requirement itself is quoted from the document and shown with each gap, so nothing is invented. Each question is answered Yes, Partly, No, Not sure or Not applicable; Yes scores 1, Partly half, and Not applicable is left out. Gaps are ordered by priority: high for a must requirement answered No, medium for a must answered Partly or Not sure or a recommended measure answered No, and low for the rest. The report can be downloaded, copied or viewed as Markdown. Everything runs in the browser, with no server and no requests to other sites, and answers are saved only in the browser. 45 Vitest tests cover the scoring, priorities, export and interface, axe-core passes in 4 app states in jsdom, and a separate axe run on the deployed site found no violations in 10 states. It is a self-check, not an official assessment.',
+    liveUrl: 'https://cyber-essentials-readiness.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/cyber-essentials-readiness',
+    thumbnail: 'cyber-essentials-readiness.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'email-spoofing-checker',
     title: 'Email Spoofing Checker',
     categories: ['Security', 'Networking'],
@@ -82,19 +95,6 @@ export const projects: Project[] = [
     liveUrl: 'https://uk-flood-alerts.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/uk-flood-alerts',
     thumbnail: 'uk-flood-alerts.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'stock-manager-rbac',
-    title: 'Stock Manager with Owner and Staff Roles',
-    categories: ['Web', 'Security'],
-    stack: ['React', 'TypeScript', 'Vite', 'Supabase', 'Postgres RLS', 'Vitest', 'axe-core'],
-    summary: 'A stock manager for a small bakery where the owner manages products and low-stock thresholds and staff record stock in and out, with both roles enforced by Postgres Row Level Security.',
-    description:
-      'Users sign in with Supabase Auth and get the owner or staff role from a profiles table that no client can write to. Row Level Security policies, backed by security-definer helper functions in an unexposed schema, let staff read stock and record movements while only the owner can create, edit or delete products and change thresholds. Column privileges stop anyone, including the owner, from setting a quantity directly: every change goes through a trigger that locks the row, blocks negative stock and writes an append-only audit trail of who did what and when. The app shows in-app low-stock alerts and exports products and movements to CSV with formula-injection protection. 32 Vitest tests cover the logic and both role dashboards with axe-core, and 18 integration tests run against the live database to prove that staff cannot edit products or thresholds and that anonymous visitors see nothing. Public demo accounts for both roles are in the README, and the demo data resets every night with pg_cron.',
-    liveUrl: 'https://stock-manager-rbac.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/stock-manager-rbac',
-    thumbnail: 'stock-manager-rbac.webp',
     created: '2026-12',
   },
   {
