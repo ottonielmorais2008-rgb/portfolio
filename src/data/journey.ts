@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Email Spoofing Checker',
+    type: 'Security / Networking',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/email-spoofing-checker',
+    liveUrl: 'https://email-spoofing-checker.vercel.app',
+    thumbnails: ['email-spoofing-checker.webp'],
+  },
+  {
     name: 'UK ISP Network Explorer',
     type: 'Networking / Web',
     month: 'Dec 2026',

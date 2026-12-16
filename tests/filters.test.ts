@@ -41,7 +41,7 @@ describe('filterProjects', () => {
 
   it('returns Security projects including the dual-tagged stock manager and PQ Readiness Scanner', () => {
     const result = filterProjects(projects, 'Security').map((p) => p.slug);
-    expect(result).toEqual(['stock-manager-rbac', 'pq-readiness-scanner']);
+    expect(result).toEqual(['email-spoofing-checker', 'stock-manager-rbac', 'pq-readiness-scanner']);
   });
 
   it('returns only the RWA dashboard for Crypto', () => {
@@ -49,14 +49,14 @@ describe('filterProjects', () => {
     expect(result).toEqual(['solana-rwa-dashboard']);
   });
 
-  it('returns only the UK ISP Network Explorer for Networking', () => {
+  it('returns the Email Spoofing Checker and the UK ISP Network Explorer for Networking', () => {
     const result = filterProjects(projects, 'Networking').map((p) => p.slug);
-    expect(result).toEqual(['uk-isp-network-explorer']);
+    expect(result).toEqual(['email-spoofing-checker', 'uk-isp-network-explorer']);
   });
 
-  it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts, the stock manager and the UK Food Hygiene Checker for Web', () => {
+  it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records, UK Flood Alerts and the stock manager for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac', 'uk-food-hygiene-checker']);
+    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts', 'stock-manager-rbac']);
   });
 
   it('does not mutate the original list', () => {
@@ -70,10 +70,10 @@ describe('countByFilter and isFilterId', () => {
   it('counts each known filter', () => {
     expect(countByFilter(projects, 'All')).toBe(8);
     expect(countByFilter(projects, 'AI')).toBe(1);
-    expect(countByFilter(projects, 'Security')).toBe(2);
+    expect(countByFilter(projects, 'Security')).toBe(3);
     expect(countByFilter(projects, 'Crypto')).toBe(1);
-    expect(countByFilter(projects, 'Networking')).toBe(1);
-    expect(countByFilter(projects, 'Web')).toBe(6);
+    expect(countByFilter(projects, 'Networking')).toBe(2);
+    expect(countByFilter(projects, 'Web')).toBe(5);
   });
 
   it('accepts only known filter ids', () => {
