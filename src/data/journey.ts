@@ -12,6 +12,15 @@ export const journeyHeading = '20+ projects shipped';
 
 export const journey: JourneyItem[] = [
   {
+    name: 'Solana Transaction Reconciler',
+    type: 'Crypto / Web',
+    month: 'Dec 2026',
+    isoMonth: '2026-12',
+    repoUrl: 'https://github.com/ottonielmorais2008-rgb/solana-tx-reconciler',
+    liveUrl: 'https://solana-tx-reconciler.vercel.app',
+    thumbnails: ['solana-tx-reconciler.webp'],
+  },
+  {
     name: 'Cyber Essentials Readiness Checker',
     type: 'Security',
     month: 'Dec 2026',
