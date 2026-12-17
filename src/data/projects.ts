@@ -20,6 +20,19 @@ export const FILTERS: FilterId[] = ['All', 'AI', 'Security', 'Crypto', 'Networki
 
 export const projects: Project[] = [
   {
+    slug: 'solana-tx-reconciler',
+    title: 'Solana Transaction Reconciler',
+    categories: ['Crypto', 'Web'],
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'axe-core', 'Solana JSON-RPC'],
+    summary: 'Read-only Solana mainnet transaction reconciler: paste a signature and optional expected balance changes to inspect exact per-account SOL and SPL token deltas, network fees, conservation checks, shareable links and JSON export.',
+    description:
+      'The app reads finalised Solana mainnet transactions directly from a keyless public RPC (PublicNode, with fallback to the mainnet-beta endpoint) and computes per-account SOL deltas in lamports and SPL token deltas in raw token units using BigInt so decimal checks never drift. For every transaction it separates the fee payer network fee from transfer amounts, checks that the sum of SOL deltas plus the fee equals zero, handles newly created or closed token accounts, and reports on-chain errors on failed transactions. Optional expected balance changes can be added per account and asset to flag exact matches or mismatches with exact differences, encoded into a shareable URL and exported as a JSON report. There is no wallet connection, no signing and no private key, and it is informational rather than financial advice. 28 Vitest tests run against four real saved mainnet transactions and a multi-token swap, axe-core passes in 5 app states in jsdom, and a separate axe run on the deployed site found no violations in 9 states including a 375 px screen.',
+    liveUrl: 'https://solana-tx-reconciler.vercel.app',
+    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-tx-reconciler',
+    thumbnail: 'solana-tx-reconciler.webp',
+    created: '2026-12',
+  },
+  {
     slug: 'cyber-essentials-readiness',
     title: 'Cyber Essentials Readiness Checker',
     categories: ['Security'],
@@ -108,19 +121,6 @@ export const projects: Project[] = [
     liveUrl: 'https://pq-readiness-scanner.vercel.app',
     sourceUrl: 'https://github.com/ottonielmorais2008-rgb/pq-readiness-scanner',
     thumbnail: 'pq-readiness-scanner.webp',
-    created: '2026-12',
-  },
-  {
-    slug: 'solana-rwa-dashboard',
-    title: 'Solana RWA Dashboard',
-    categories: ['Crypto'],
-    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Solana RPC'],
-    summary: 'A read-only dashboard of 21 tokenized treasuries, stocks and ETFs on Solana, with every mint address linked to the issuer page it came from.',
-    description:
-      'Fake tokens can copy an official name and ticker, so each mint in the curated list was copied from an issuer page (Ondo, xStocks, BlackRock, Superstate and Franklin Templeton) and that source is stored per token and shown on its card. From a keyless public RPC the page reads each mint: exact supply, decimals, SPL Token or Token-2022, whether a mint or freeze authority is set, and the issuer controls built into the mint, such as a permanent delegate, a transfer hook, a pause switch or a scaled balance. The latest transactions load on demand with Solscan and Solana Explorer links. A category filter and search narrow the list, and a rate-limited RPC falls back to a second endpoint and then to a clear notice. There is no wallet connection, no key and no price. It is built for people who want to verify an official mint or compare issuers, not as financial advice.',
-    liveUrl: 'https://solana-rwa-dashboard.vercel.app',
-    sourceUrl: 'https://github.com/ottonielmorais2008-rgb/solana-rwa-dashboard',
-    thumbnail: 'solana-rwa-dashboard.webp',
     created: '2026-12',
   },
 

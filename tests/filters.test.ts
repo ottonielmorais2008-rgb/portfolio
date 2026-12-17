@@ -9,7 +9,7 @@ import {
 
 describe('matchesFilter', () => {
   const auditor = projects.find((p) => p.slug === 'pq-readiness-scanner')!;
-  const explorer = projects.find((p) => p.slug === 'solana-rwa-dashboard')!;
+  const explorer = projects.find((p) => p.slug === 'solana-tx-reconciler')!;
   it('returns every project for All', () => {
     expect(matchesFilter(auditor, 'All')).toBe(true);
     expect(matchesFilter(explorer, 'All')).toBe(true);
@@ -46,7 +46,7 @@ describe('filterProjects', () => {
 
   it('returns only the RWA dashboard for Crypto', () => {
     const result = filterProjects(projects, 'Crypto').map((p) => p.slug);
-    expect(result).toEqual(['solana-rwa-dashboard']);
+    expect(result).toEqual(['solana-tx-reconciler']);
   });
 
   it('returns the Email Spoofing Checker and the UK ISP Network Explorer for Networking', () => {
@@ -56,7 +56,7 @@ describe('filterProjects', () => {
 
   it('returns the dual-tagged UK ISP Network Explorer, the UK Working Days Counter, UK Wildlife Records and UK Flood Alerts for Web', () => {
     const result = filterProjects(projects, 'Web').map((p) => p.slug);
-    expect(result).toEqual(['uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts']);
+    expect(result).toEqual(['solana-tx-reconciler', 'uk-isp-network-explorer', 'uk-working-days', 'uk-wildlife-records', 'uk-flood-alerts']);
   });
 
   it('does not mutate the original list', () => {
@@ -73,7 +73,7 @@ describe('countByFilter and isFilterId', () => {
     expect(countByFilter(projects, 'Security')).toBe(3);
     expect(countByFilter(projects, 'Crypto')).toBe(1);
     expect(countByFilter(projects, 'Networking')).toBe(2);
-    expect(countByFilter(projects, 'Web')).toBe(4);
+    expect(countByFilter(projects, 'Web')).toBe(5);
   });
 
   it('accepts only known filter ids', () => {
